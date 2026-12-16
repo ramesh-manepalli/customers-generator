@@ -1,0 +1,2 @@
+# customers-generator
+generate customers
